@@ -1,4 +1,6 @@
-<img src="assets/banner.svg" alt="I build web products in Arabic and English. Front-End Developer at Blue Ribbon, open to roles and freelance work." width="100%">
+<img src="assets/banner.svg" alt="Shady Gamal, full-stack software engineer. Arabic and English." width="100%">
+
+I build web products from database to interface, in Arabic and English.
 
 ## Selected work
 
@@ -21,7 +23,9 @@ Bilingual site with right-to-left support and motion.<br>
 
 ## What I work with
 
-React · Next.js · TypeScript · Tailwind CSS · Supabase<br>
+**Interface:** React · Next.js · TypeScript · Tailwind CSS<br>
+**Server and data:** Node.js · Supabase · Postgres<br>
+**AI:** Gemini · Claude<br>
 Google UX Design certificate
 
 ## Contact
