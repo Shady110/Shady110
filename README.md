@@ -1,6 +1,6 @@
 <img src="assets/banner-ship.svg" alt="Shady Gamal, full-stack software engineer. Design, build, ship." width="100%">
 
-I build web products from database to interface, in Arabic and English.
+**Full-Stack Software Engineer.** I build web products from database to interface, in Arabic and English.
 
 ## Selected work
 
