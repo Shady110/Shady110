@@ -27,7 +27,7 @@ Healthcare platform for patients, doctors and assistants. Being rebuilt.<br>
 </tr>
 </table>
 
-**Portfolio:** [shadygamal.com](https://shadygamal.com) · [code](https://github.com/Shady110/portfolio-nextjs)
+**Portfolio:** [shadygamal.com](https://shadygamal.com)
 
 ## What I work with
 
