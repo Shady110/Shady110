@@ -1,4 +1,4 @@
-<img src="assets/banner-portfolio.svg" alt="Shady Gamal, full-stack software engineer. Arabic and English." width="100%">
+<img src="assets/banner-ship.svg" alt="Shady Gamal, full-stack software engineer. Design, build, ship." width="100%">
 
 I build web products from database to interface, in Arabic and English.
 
