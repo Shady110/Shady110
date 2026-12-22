@@ -4,26 +4,34 @@
 
 ## Selected work
 
+### Bestim · Founder and developer
+The trusted record of your car: an Arabic and English app with voice logging that works offline.<br>
+[App Store](https://apps.apple.com/eg/app/bestim/id6828957772) · [Website](https://bestim-eg.com) · [Case study](https://github.com/Shady110/bestim-showcase)
+
+<a href="https://github.com/Shady110/bestim-showcase"><img src="assets/bestim.jpg" alt="Four Bestim app screens" width="100%"></a>
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://flow-agency-eg.com"><img src="assets/flow.jpg" alt="Flow home page"></a>
-<b>Flow</b><br>
-Agency platform: marketing site, team and client dashboards, payments.<br>
+<a href="https://github.com/Shady110/flow-showcase"><img src="assets/flow.jpg" alt="Flow home page"></a>
+<b>Flow · Former co-founder and developer</b><br>
+Content studio platform: marketing site, operations dashboard and client portal.<br>
 <a href="https://flow-agency-eg.com">Live site</a> · <a href="https://github.com/Shady110/flow-showcase">Case study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://shadygamal.com"><img src="assets/portfolio.jpg" alt="Portfolio home page"></a>
-<b>Portfolio</b><br>
-Bilingual site with right-to-left support and motion.<br>
-<a href="https://shadygamal.com">Live site</a> · <a href="https://github.com/Shady110/portfolio-nextjs">Code</a>
+<a href="https://github.com/Shady110/medeg-showcase"><img src="assets/medeg.jpg" alt="Med-EG doctor portal"></a>
+<b>Med-EG · Team project</b><br>
+Healthcare platform for patients, doctors and assistants. Being rebuilt.<br>
+<a href="https://github.com/Shady110/medeg-showcase">Case study</a> · <a href="https://github.com/Med-EG">Code</a>
 </td>
 </tr>
 </table>
 
+**Portfolio:** [shadygamal.com](https://shadygamal.com) · [code](https://github.com/Shady110/portfolio-nextjs)
+
 ## What I work with
 
-**Interface:** React · Next.js · TypeScript · Tailwind CSS<br>
+**Interface:** React · Next.js · React Native · Expo · TypeScript · Tailwind CSS<br>
 **Server and data:** Node.js · Supabase · Postgres<br>
 **AI:** Gemini · Claude<br>
 Google UX Design certificate
